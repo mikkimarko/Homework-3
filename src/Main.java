@@ -35,7 +35,8 @@ public class Main {
         byte AS_Students = 27;
         byte EA_students = 30;
         short allPaper = 480;
-        System.out.println("На каждого ученика рассчитано " + (allPaper / (LP_Students + AS_Students + EA_students)) + " листов бумаги.");
+        int paperPerStudent = allPaper / (LP_Students + AS_Students + EA_students);
+        System.out.println("На каждого ученика рассчитано " + paperPerStudent + " листов бумаги.");
 
         byte productivity = 16;
         byte time = 2;
